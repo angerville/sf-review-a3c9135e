@@ -99,3 +99,14 @@
 - H10 창작 부분: "10초 전" 세 여인이 걸어 들어와 허리를 굽히는 움직임, 짐수레 이동, 인물·건초더미의 단순화된 모양(원작 이미지를 쓰지 않음).
 - I10 근거(미네소타 자연자원부, 콜로라도 공원야생동물청, 영국 소방서·RLSS UK): 얼음 위로 나가지 않는다(구하러 간 사람도 빠질 수 있음). 도움을 외치고 신고한다. 물가에서 엎드려 막대·나뭇가지로 내밀고, 닿지 않으면 밧줄이나 뜨는 물건을 던진다. 그래도 안 되면 도움을 부르러 간다. 얼음에 빠지는 순간과 얼음 위로 들어가는 행동은 보여 주지 않음(X 카드로만 표시). https://dnr.state.mn.us/safety/ice/saving.html , https://cpw.state.co.us/learn/Pages/SurvivalIceSafety.aspx , https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety , https://essex-fire.gov.uk/winter-water-safety , https://www.rlss.org.uk/News/the-dangers-of-frozen-water
 - K10 사실 부분: 달걀 커피(cà phê trứng)는 하노이의 이름난 음료로, 달걀노른자를 설탕·연유와 거품 내어 커피 위에 올린다. 기원은 카페 장(Café Giảng) 측 주장(1946년 우유가 부족할 때 응우옌 반 장이 만들었다)으로 소개했고, 독립 기록으로는 확인하지 못했다. 맛 단정 없음, 달걀·우유 포함 표시. https://www.mentalfloss.com/food/coffee/vietnamese-egg-coffee-origin , https://vietcetera.com/en/the-history-of-egg-coffee , https://www.foodrepublic.com/1737174/vietnamese-egg-coffee-history/
+
+## 11차 (A11~K11)
+- 그림·소리: 모두 Python 코드로 직접 그리고 합성. 외부 이미지·음원 없음. Codex 이미지 생성은 쓰지 않음.
+- A11·E11·F11·G11·J11: 창작. (A11의 펭귄이 줄지어 자리를 바꾸는 모습은 실제 무리 행동을 단순화한 창작 표현이다.)
+- B11: 믹서에 따뜻한 물과 주방세제를 넣고 돌려 씻는 흔한 주방 방법. 손이 칼날 근처로 가지 않게 연출. 실제로 시연·계측하지 않았다.
+- C11: 계단 모양(2-2-2) 전개도. 코드에서 정육면체를 전개도 위로 굴려 각 칸이 닿는 면을 계산해 별의 맞은편이 하트임을 assert로 확인. 같은 접기 코드로 십자 전개도(위·아래, 왼쪽·오른쪽, 가운데·꼬리가 맞은편)도 assert로 검사.
+- D11 근거: 핀 텀블러 자물쇠는 스프링이 드라이버 핀·키 핀을 눌러 플러그와 몸통 경계(시어 라인)를 막고, 맞는 열쇠의 홈이 모든 핀의 경계를 시어 라인에 맞추면 플러그가 돈다. 핀 높이·홈 모양은 단순화. https://en.wikipedia.org/wiki/Pin_tumbler_lock
+- H11 사실 부분(암스테르담 국립미술관 소장품 기록): 요하네스 페르메이르 「우유 따르는 여인」, 1660년경, 캔버스에 유화, 45.5×41 cm, 소장 번호 SK-A-2344. https://www.rijksmuseum.nl/en/collection/SK-A-2344
+- H11 창작 부분: "10초 전" 걸어 들어와 주전자를 드는 움직임, 인물·사물의 단순화된 모양(원작 이미지를 쓰지 않음).
+- I11 근거(Technical Safety BC, 뉴욕시 건물국, Otis): 엘리베이터에 갇히면 문을 억지로 열거나 천장 구멍으로 나가지 않는다(엘리베이터가 다시 움직일 수 있음). 비상벨·도움 버튼이나 전화로 알리고, 침착하게 안에서 구조대를 기다린다. 문을 여는 행동은 X 카드로만 표시. https://blog.technicalsafetybc.ca/stuck-elevator-3-things-you-must-know , https://www.nyc.gov/site/buildings/tenant/elevator-issues.page , https://www.otis.com/en/us/w/5-steps-to-take-if-your-elevator-stops
+- K11 사실 부분: 감자칩을 빵 사이에 넣은 크리스프 샌드위치는 영국·아일랜드에서 흔하며 crisp butty 등으로도 부른다. 기원은 확실하지 않아 다루지 않음. 맛 단정 없음, 밀·우유 포함 표시. https://en.wikipedia.org/wiki/Crisp_sandwich , https://www.mashed.com/1333566/origin-story-potato-chips-sandwiches
