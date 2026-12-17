@@ -110,3 +110,14 @@
 - H11 창작 부분: "10초 전" 걸어 들어와 주전자를 드는 움직임, 인물·사물의 단순화된 모양(원작 이미지를 쓰지 않음).
 - I11 근거(Technical Safety BC, 뉴욕시 건물국, Otis): 엘리베이터에 갇히면 문을 억지로 열거나 천장 구멍으로 나가지 않는다(엘리베이터가 다시 움직일 수 있음). 비상벨·도움 버튼이나 전화로 알리고, 침착하게 안에서 구조대를 기다린다. 문을 여는 행동은 X 카드로만 표시. https://blog.technicalsafetybc.ca/stuck-elevator-3-things-you-must-know , https://www.nyc.gov/site/buildings/tenant/elevator-issues.page , https://www.otis.com/en/us/w/5-steps-to-take-if-your-elevator-stops
 - K11 사실 부분: 감자칩을 빵 사이에 넣은 크리스프 샌드위치는 영국·아일랜드에서 흔하며 crisp butty 등으로도 부른다. 기원은 확실하지 않아 다루지 않음. 맛 단정 없음, 밀·우유 포함 표시. https://en.wikipedia.org/wiki/Crisp_sandwich , https://www.mashed.com/1333566/origin-story-potato-chips-sandwiches
+
+## 12차 (A12~K12)
+- 그림·소리: 모두 Python 코드로 직접 그리고 합성. 외부 이미지·음원 없음. Codex 이미지 생성은 쓰지 않음.
+- A12·E12·F12·G12·J12: 창작. (F12의 전화번호 555-0123은 가상 번호다.)
+- B12: 숟가락 가장자리로 생강 껍질을 긁어내는 흔한 주방 방법. 실제로 시연·계측하지 않았다.
+- C12: 거울은 좌우를 뒤집으므로 바늘 각도 a가 360-a로 바뀐다. 실제 시각 = 12:00 - 보이는 시각. 코드에서 4:35를 뒤집은 바늘 각도가 7:25와 일치함을 assert로 확인.
+- D12 근거: 우산은 러너가 대를 따라 올라가면 살대(스트레처)가 우산살을 밀어 펴고, 스프링 걸쇠가 러너를 걸어 고정한다. 길이·각도는 단순화(살대 길이가 일정하도록 계산). https://www.hunker.com/13403744/how-to-make-a-japanese-umbrella , https://patents.google.com/patent/US855142A/en
+- H12 사실 부분(시카고 미술관 소장품 기록): 귀스타브 카유보트 「파리의 거리, 비 오는 날」, 1877, 캔버스에 유화, 212.2×276.2 cm, 소장 번호 1964.336. https://www.artic.edu/artworks/20684/paris-street-rainy-day
+- H12 창작 부분: "10초 전" 걸어오는 움직임과 빗줄기, 인물·건물의 단순화된 모양(원작 이미지를 쓰지 않음), 크기 비교용 1.7 m 사람 그림.
+- I12 근거: 말벌·벌이 가까이 오면 손으로 치거나 팔을 휘두르지 말고 침착하게 천천히 자리를 피한다(NHS 인용 기사, 샌버너디노 카운티 보건국, 영국 해충방제협회). 쏘인 뒤 숨쉬기 힘들거나 얼굴·목이 부으면 바로 응급 신고(NHS 111 Wales). 손으로 치는 행동은 X 카드로만 표시. https://www.sbcounty.gov/uploads/dph/EHS/Programs/Vector/bee-and-wasp-safety-tips.pdf , https://www.iflscience.com/plants-and-animals/heres-what-to-do-if-attacked-by-swarm-wasps-bees/ , https://bpca.org.uk/news-and-blog/pest-watch/page-3/-how-to-identify-things-that-go-buzz-and-striped-flying-insects/275314 , https://111.wales.nhs.uk/insectbitesandstings/
+- K12 사실 부분: 빵에 초콜릿·올리브유·소금을 올린 pa amb xocolata(oli i sal)는 카탈루냐의 전통 간식이다. 정확한 기원은 확실하지 않아 다루지 않음. 맛 단정 없음, 밀 포함·일부 초콜릿 우유·대두 표시. https://grantourismotravels.com/afternoon-chocolate-delight- , https://reportergourmet.com/en/news/7094-ferran-adria-reveals-his-recipe-with-only-3-ingredients-bread-olive-oil-and-chocolate
