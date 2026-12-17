@@ -88,3 +88,14 @@
 - H9 창작 부분: "10초 전" 사냥꾼이 걸어오는 움직임, 액자·연작 칸의 색면 그림은 상징 표현이다(원작 이미지를 쓰지 않음, 다른 연작 그림은 색으로만 표시).
 - I9 근거(미국 소방청 USFA 그림 안내, 시 소방서 안내): 옷에 불이 붙으면 뛰지 않는다(바람이 불을 키움). 멈추고, 바닥에 엎드려 손으로 얼굴을 가리고, 불이 꺼질 때까지 구른다. https://www.usfa.fema.gov/gallery/pictographs/stop-drop-roll.html , https://phoenix.gov/fire/safety-information/fire-safety/stopdroproll , https://www.sanjoseca.gov/your-government/departments-offices/fire-department/public-education/fire-prevention/stop-drop-roll , https://www.tn.gov/commerce/news/2016/7/19/state-fire-marshal-children-often-get-confused-about-stop-drop-and-roll.html . 화상은 찬물로 식히고 어른에게 알린다: https://fire.nsw.gov.au/page.php?id=311 . 뛰는 장면은 그리지 않고 X 표시된 선택지로만 보여 줬다.
 - K9 사실 부분: 브라질에서는 아보카도를 우유·설탕과 갈아 단 음료(vitamina de abacate)로 먹는 일이 흔하다. https://www.tudogostoso.com.br/receita/85951-vitamina-de-abacate.html , https://app.ckbk.com/recipe/braz95558c05s001ss001r013/doce-de-abacate . 맛은 평가하지 않았다(시식하지 않음). 우유가 들어간다.
+
+## 10차 (A10~K10)
+- 그림·소리: 모두 Python 코드로 직접 그리고 합성. 외부 이미지·음원 없음.
+- A10·E10·F10·G10·J10: 창작.
+- B10: 도마 밑에 젖은 키친타월이나 행주를 깔아 미끄럼을 막는 흔한 주방 방법. 실제로 시연·계측하지 않았다.
+- C10: 멜론+사과=배 2개, 배=사과 3개 → 멜론=사과 5개. 코드에서 배 1~29개, 멜론 1~59개 범위를 전수 대입해 답이 하나(5)뿐임을 assert로 확인.
+- D10: V브레이크의 일반 구조(레버→케이블→두 팔→패드가 림을 집음)를 단순화한 그림. 외부 자료로 따로 확인하지 않았고 실물 계측도 하지 않았다.
+- H10 사실 부분(오르세 미술관 소장품 기록·Smarthistory): 장프랑수아 밀레 「이삭 줍는 여인들(Des glaneuses)」, 1857년, 캔버스에 유화, 83.5×110 cm, 오르세 미술관(RF 592). 이삭줍기는 추수 뒤 남은 곡식을 줍는 일이며, 그림 뒤쪽에 말 탄 감독관이 있다. https://www.musee-orsay.fr/es/artistes/oeuvres/157734/D , https://smarthistory.org/?p=2522
+- H10 창작 부분: "10초 전" 세 여인이 걸어 들어와 허리를 굽히는 움직임, 짐수레 이동, 인물·건초더미의 단순화된 모양(원작 이미지를 쓰지 않음).
+- I10 근거(미네소타 자연자원부, 콜로라도 공원야생동물청, 영국 소방서·RLSS UK): 얼음 위로 나가지 않는다(구하러 간 사람도 빠질 수 있음). 도움을 외치고 신고한다. 물가에서 엎드려 막대·나뭇가지로 내밀고, 닿지 않으면 밧줄이나 뜨는 물건을 던진다. 그래도 안 되면 도움을 부르러 간다. 얼음에 빠지는 순간과 얼음 위로 들어가는 행동은 보여 주지 않음(X 카드로만 표시). https://dnr.state.mn.us/safety/ice/saving.html , https://cpw.state.co.us/learn/Pages/SurvivalIceSafety.aspx , https://www.cheshirefire.gov.uk/your-safety/water-safety/ice-safety , https://essex-fire.gov.uk/winter-water-safety , https://www.rlss.org.uk/News/the-dangers-of-frozen-water
+- K10 사실 부분: 달걀 커피(cà phê trứng)는 하노이의 이름난 음료로, 달걀노른자를 설탕·연유와 거품 내어 커피 위에 올린다. 기원은 카페 장(Café Giảng) 측 주장(1946년 우유가 부족할 때 응우옌 반 장이 만들었다)으로 소개했고, 독립 기록으로는 확인하지 못했다. 맛 단정 없음, 달걀·우유 포함 표시. https://www.mentalfloss.com/food/coffee/vietnamese-egg-coffee-origin , https://vietcetera.com/en/the-history-of-egg-coffee , https://www.foodrepublic.com/1737174/vietnamese-egg-coffee-history/
