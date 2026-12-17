@@ -1,0 +1,75 @@
+# 출처·근거 기록 (Claude 추가 제작 A4~F5)
+
+## 그림 소재
+- A4·B4·E4·F4 배경과 캐릭터·사물 그림: Codex(gpt-6.3-astra, 이미지·에셋 프로필)가 이번 작업용으로 새로 생성. 외부 이미지 사용 없음.
+- C4·D4: Python(numpy·Pillow) 코드로 직접 그림.
+- F4 휴대폰은 생성된 뒷면 그림이 특정 제품과 닮아 쓰지 않고, 화면 쪽을 코드로 직접 그림.
+- 글꼴: NanumSquareRound ExtraBold(제목·후킹 문구), Bahnschrift(F4 날짜 도장). 이 PC에 설치된 글꼴.
+
+## 소리
+- 배경음과 효과음은 모두 numpy로 직접 합성. 외부 음원·샘플 사용 없음, 기존 곡 사용 없음.
+
+## 내용 근거
+- C4 퀴즈: 정답 B. 위 컵은 오른쪽 아래 배출구로 먼저 빠지고(왼쪽 위 배출구 높이에 닿지 않음), R컵의 바닥 관은 코르크로 막혀 D로 가지 않으며, R컵 중간 배출구가 B로 이어짐. 화면 속 물의 흐름은 같은 규칙으로 계산해 그림.
+- D4 변기 물탱크: 레버→체인→플래퍼 열림→배수, 물이 거의 빠지면 플래퍼가 닫힘, 공(부구)이 내려가면 급수 밸브가 열리고 공이 올라오면 닫힘, 보충관이 넘침관으로 물을 보냄. 일반적인 볼탭식(ballcock) 구조를 단순화한 것이며, 이번 작업에서 외부 자료와 대조하지는 않음.
+- B4 정리법(시트 세트를 베갯잇에 넣어 보관): 널리 쓰이는 생활 정리법. 안전상 문제 없음. 효과를 실측하지는 않음.
+- E4·A4: 창작 이야기.
+- F4: 1985년 필름 카메라는 현상·인화를 맡긴 뒤 며칠 뒤에 사진을 받는 연출. 날짜(7월 17일→20일)는 창작.
+
+## 2차 (A5~F5)
+- 그림: 6편 모두 Python(numpy·Pillow) 코드로 직접 그림. Codex·외부 이미지 사용 없음. 글꼴은 NanumSquareRound(EB·B), NanumBarunpen(F5 쪽지).
+- 소리: 모두 numpy 합성. 외부 음원 없음.
+- B5: 겹쳐 낀 유리컵은 안쪽 컵을 차갑게(수축), 바깥 컵을 따뜻하게(팽창) 하면 빠지는 널리 알려진 방법. 끓는 물이 아닌 따뜻한 물로 표현. 직접 실측하지 않음.
+- C5: 정답 DOWN. 맞물린 톱니는 매번 방향이 바뀌고(A 시계→B 반시계→C 시계), 같은 축 풀리는 C와 같이 돌고, 꼬인 벨트가 방향을 뒤집고(D 반시계), D→E에서 다시 뒤집혀(E 시계) 드럼에 감긴 줄이 풀리며 양동이가 내려감. 톱니 맞물림 거리는 코드에서 검사함.
+- D5: 프리허브의 걸쇠(pawl)·톱니(ratchet) 원리를 단순화. 외부 자료와 대조하지 않음.
+- E5·A5: 창작 이야기. F5: 전화번호 555-0192는 가상 번호(555 국번)로 표기.
+
+## 3차 (A6~F8)
+- 그림: 18편 모두 Python(numpy·Pillow) 코드로 직접 그림. Codex·외부 이미지 사용 없음. 글꼴은 NanumSquareRound(EB·B), Georgia(F6 사전).
+- 소리: 모두 numpy 합성(E8 동물 소리 포함). 외부 음원 없음.
+- C6: 정답 30. 꼭짓점에서 나온 선 5개(두 개 고르기 10가지) × 가로선 3개. 코드에서 모든 선 조합을 직접 세어 30인지 검사함.
+- C7: 정답 C. 연줄 경로를 처음부터 C로 이어지게 만들고 코드에서 끝점을 검사함.
+- C8: 정답 B. 코드에서 B만 목표 도형을 돌린 모양이고, A·C는 거울상, D는 돌려도 뒤집어도 목표와 다른지 검사함.
+- D6(토스터 바이메탈), D7(보온병 진공층), D8(물비누 펌프 밸브): 일반적인 구조를 단순화한 것이며 외부 자료와 대조하지 않음.
+- B6(그릇 두 개로 마늘 흔들기), B7(나무 주걱으로 끓어 넘침 막기), B8(물 넣은 컵에서 달걀 흔들기): 널리 알려진 생활 요령. 직접 실측하지 않았고 재료 상태에 따라 효과가 다를 수 있음.
+- A6~A8, E6~E8: 창작 이야기. F6~F8의 숫자(시간, 12.4GB 등)와 이름(SPACE DOGS, SKY RUNNER, GAME STATION)은 연출용 가상.
+
+## 4차 (G4~K4)
+- 그림·소리: 모두 Python 코드로 직접 그리고 합성. 외부 이미지·음원 없음.
+- H4 사실 부분(메트로폴리탄 미술관 자료로 확인): 「가나가와 앞바다 파도 아래」는 『후가쿠 36경(Thirty-six Views of Mount Fuji)』 연작의 목판화이며, 이 연작은 1831년 무렵 광고되었다. 새로 수입된 프러시안 블루(베를린 블루)를 쪽빛(인디고)과 겹쳐 찍었다. https://www.metmuseum.org/essays/hokusai-great-wave , https://www.metmuseum.org/about-the-met/conservation-and-scientific-research/conservation-stories/2020/hokusai-great-wave
+- H4 창작 부분: "10초 전" 파도가 자라는 장면, 판을 찍는 순서 연출, 그림체는 원작을 단순화한 재해석이다(원작 이미지를 쓰지 않음).
+- I4 근거(미국 소방청 USFA): 작은 기름 불은 뚜껑을 밀어 덮고 불을 끄고, 식을 때까지 뚜껑을 둔다. 기름 불에 물을 쓰지 않는다. 불이 크면 밖으로 나가 도움을 요청한다. https://www.usfa.fema.gov/downloads/fief/handouts/fief_cooking_safety_flyer.pdf , https://www.usfa.fema.gov/gallery/pictographs/pictograph34.html . 물을 붓는 장면은 그리지 않고 X 표시만 했다.
+- K4: 감자튀김을 아이스크림에 찍는 조합을 보여 주기만 하고 맛을 평가하지 않았다(시식하지 않음).
+- G4·J4: 창작.
+
+## 5차 (G5~K5)
+- 그림·소리: 모두 Python 코드로 직접 그리고 합성. 외부 이미지·음원 없음.
+- H5 사실 부분(시카고 미술관 자료로 확인): 조르주 쇠라 「그랑드자트섬의 일요일 오후」는 1884~86년에 그렸고, 작은 색 점을 찍는 방식(점묘법)으로 완성했으며, 시카고 미술관(Art Institute of Chicago)에 있다. https://www.artic.edu/artworks/27992/a-sunday-on-la-grande-jatte-1884
+- H5 창작 부분: "10초 전" 사람들이 자리로 걸어오는 장면, 점이 나타나는 연출, 그림체는 원작을 단순화한 재해석이다(원작 이미지를 쓰지 않음).
+- I5 근거(미국 질병통제예방센터 CDC, 연방재난관리청 FEMA): 흔들리면 엎드리고(Drop) 튼튼한 탁자 밑에서 머리와 목을 가리고(Cover) 흔들림이 멈출 때까지 꽉 잡는다(Hold On). 문틀은 안전한 곳이 아니다. 실내에 있으면 밖으로 뛰어나가지 않는다. https://www.cdc.gov/earthquakes/safety/stay-safe-during-an-earthquake.html , https://www.ready.gov/earthquakes (FEMA 운영, 실내에 있으면 밖으로 뛰지 말고 문틀을 피하라고 안내)
+- K5 사실 부분: 미국 버몬트주는 1999년 법(1 V.S.A. § 512)으로 애플파이를 주 파이로 정했고, 우유·체더치즈(1/2온스 이상)·바닐라 아이스크림 가운데 하나를 곁들이도록 "성의 있게 노력"하라고 적었다. https://legislature.vermont.gov/statutes/section/01/011/00512 , https://statesymbolsusa.org/node/608 . 맛은 평가하지 않았다(시식하지 않음). 밀·유제품이 들어가는 음식이다.
+- G5·J5: 창작.
+
+## 6차 (G6~K6)
+- 그림·소리: 모두 Python 코드로 직접 그리고 합성. 외부 이미지·음원 없음.
+- H6 사실 부분(마우리츠하위스 미술관 자료로 확인): 요하네스 베르메르 「진주 귀고리를 한 소녀」는 1665년경 작품이고, 실제 인물의 초상화가 아니라 상상 인물을 그린 '트로니(tronie)'이며, 헤이그 마우리츠하위스 미술관에 있다. 머릿수건의 파란색에 울트라마린 안료를 많이 썼다(2020년 연구). https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring , https://mauritshuis.nl/en/our-collection/restoration-and-research/closer-to-vermeer-and-the-girl/girl-with-a-blog/blue-pigment-girl-with-a-pearl-earring-vermeer
+- H6 창작 부분: "10초 전" 누군가 불러 소녀가 돌아보는 장면, 그림체는 원작을 단순화한 재해석이다(원작 이미지를 쓰지 않음). 진주 장면에는 사실 주장을 넣지 않았다.
+- I6 근거(미국 해양대기청 NOAA, 국립기상청 NWS): 이안류는 사람을 바다 쪽으로 끌고 간다. 거슬러 헤엄치지 말고 침착하게 떠서 힘을 아끼고, 해변과 나란히 헤엄쳐 빠져나온 뒤 비스듬히 해변으로 돌아온다. 빠져나오기 어려우면 해변을 보고 손을 흔들며 도움을 청한다. 안전요원이 있는 해변이 가장 안전하다. https://www.noaa.gov/jetstream/ocean/rip-currents/rip-current-safety , https://www.nhc.noaa.gov/rip-currents/survive.html . 위에서 내려다본 도식으로만 그렸다.
+- K6 사실 부분: 하와이안 피자는 1962년 캐나다 온타리오주 채텀의 새틀라이트 식당에서 샘 파노풀로스가 처음 만들었다고 널리 알려져 있다(본인 주장에 근거하므로 "credited"로 표현). https://www.thecanadianencyclopedia.ca/en/article/hawaiian-pizza , https://www.cbc.ca/1.4155044 . 맛은 평가하지 않았다(시식하지 않음).
+- G6·J6: 창작.
+
+## 7차 (G7~K7)
+- 그림·소리: 모두 Python 코드로 직접 그리고 합성. 외부 이미지·음원 없음.
+- H7 사실 부분(마르모탕 모네 미술관·메트로폴리탄 미술관 자료로 확인): 클로드 모네 「인상, 해돋이」는 르아브르 항구를 그린 그림으로 마르모탕 모네 미술관(파리)에 있다(소장처 표기 1872년, 일부 자료는 1873년으로 봄). 1874년 첫 인상주의 전시에 나왔고, 비평가가 제목의 "인상"을 비꼬면서 "인상주의"라는 이름이 붙었다. https://www.marmottan.fr/en/notice/4014 , https://www.metmuseum.org/toah/hd/imml/hd_imml.htm
+- H7 창작 부분: "10초 전" 해가 떠오르고 배가 움직이는 장면, 붓 터치로 바뀌는 연출, 신문 그림은 상징 표현이다(원작 이미지를 쓰지 않음).
+- I7 근거(미국 질병통제예방센터 CDC): 낯선 개가 다가오면 가만히 있고 침착하게, 개의 눈을 똑바로 보지 않는다. 개에게서 뛰어 달아나거나 소리치지 않는다. 모르는 개에게 다가가지 않는다. https://www.cdc.gov/healthy-pets/about/dogs.html , https://www.cdc.gov/natural-disasters/psa-toolkit/staying-safe-around-dogs.html . 물거나 쫓는 장면은 그리지 않았다.
+- K7 사실 부분: 콜롬비아 보고타에는 뜨거운 초콜릿에 치즈를 넣어 먹는 전통(chocolate santafereño)이 있다. https://bogota.gov.co/en/node/78874 , https://festival.si.edu/blog/2011/colombia-recipe-of-the-day-onces-santaferenos/ . 맛은 평가하지 않았다(시식하지 않음). 유제품이 들어가는 음식이다.
+- G7·J7: 창작.
+
+## 8차 (G8~K8)
+- 그림·소리: 모두 Python 코드로 직접 그리고 합성. 외부 이미지·음원 없음.
+- H8 사실 부분(레이크스미술관 관련 자료로 확인): 렘브란트 「야간 순찰」은 1642년 작품으로 암스테르담 레이크스미술관에 있다. 원래 밤 장면이 아니며, 어두워진 니스와 때가 쌓여 밤처럼 보이게 되었다. 1715년 암스테르담 시청으로 옮길 때 벽에 맞추려고 네 변이 잘렸다. https://artsandculture.google.com/story/cwXR16Hnd0PwSQ , https://www.smithsonianmag.com/smart-news/lead-base-layer-discovered-in-rembrandt-the-night-watch-180983487/ , https://www.theartnewspaper.com/2019/02/19/trimmed-splashed-and-slashed-the-anatomy-of-rembrandts-the-night-watch
+- H8 창작 부분: "10초 전" 행진 준비 장면, 니스가 어두워지고 닦이는 연출, 잘린 띠 표현은 상징이다(원작 이미지를 쓰지 않음).
+- I8 근거(미국 국립공원관리청 NPS 주니어 레인저 "Hug-a-Tree" 안내): 길을 잃으면 가까운 나무 하나를 골라 그 곁에 머문다. 호루라기를 분다(목소리는 멀리 가지 않는다). https://www.nps.gov/articles/000/junior-ranger-my-favorite-tree.htm . 위험한 행동은 재연하지 않았다.
+- K8 사실 부분: 멕시코에서는 과일에 칠리·라임·소금을 뿌려 먹는 것이 인기 간식이다. https://mexiconewsdaily.com/lifestyle/food/botanas-unpackaged-a-peek-into-mexicos-snacking-culture/ , https://www.saveur.com/tajin-chili-lime-powder-salsa/ . 맛은 평가하지 않았다(시식하지 않음). 고추가 들어가 매울 수 있다.
+- G8·J8: 창작.
