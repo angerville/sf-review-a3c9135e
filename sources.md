@@ -73,3 +73,18 @@
 - I8 근거(미국 국립공원관리청 NPS 주니어 레인저 "Hug-a-Tree" 안내): 길을 잃으면 가까운 나무 하나를 골라 그 곁에 머문다. 호루라기를 분다(목소리는 멀리 가지 않는다). https://www.nps.gov/articles/000/junior-ranger-my-favorite-tree.htm . 위험한 행동은 재연하지 않았다.
 - K8 사실 부분: 멕시코에서는 과일에 칠리·라임·소금을 뿌려 먹는 것이 인기 간식이다. https://mexiconewsdaily.com/lifestyle/food/botanas-unpackaged-a-peek-into-mexicos-snacking-culture/ , https://www.saveur.com/tajin-chili-lime-powder-salsa/ . 맛은 평가하지 않았다(시식하지 않음). 고추가 들어가 매울 수 있다.
 - G8·J8: 창작.
+
+## 9차 (A9~F9)
+- 그림·소리: 모두 Python 코드로 직접 그리고 합성. 외부 이미지·음원 없음.
+- A9·E9·F9: 창작.
+- B9: 납작한 뚜껑 두 개 사이에 방울토마토를 넣고 위 뚜껑을 손바닥으로 누른 채 칼을 틈으로 수평으로 밀어 한 번에 자르는 흔한 주방 방법. 손은 위 뚜껑 위에만 두고 칼날은 수평으로 유지(영상에 표시). 실제로 시연·계측하지 않았다.
+- C9: 정답 D. 미로는 고정된 난수로 만들고, 치즈에서 너비 우선 탐색으로 닿는 입구가 D 하나뿐인지 코드(assert)로 확인했다.
+- D9 근거: 손 깡통따개는 깡통 테두리를 톱니 바퀴(이송 바퀴)와 원형 날 사이에 끼우고, 손잡이를 쥐면 날이 뚜껑을 뚫고, 손잡이(열쇠)를 돌리면 깡통이 돌아가며 날이 잘라 나간다. https://sciencing.com/mechanism-description-of-a-manual-can-opener-12587926.html , https://engineerfix.com/what-are-the-main-parts-of-a-can-opener/
+
+## 9차 (G9~K9)
+- 그림·소리: 모두 Python 코드로 직접 그리고 합성. 외부 이미지·음원 없음.
+- G9·J9: 창작.
+- H9 사실 부분(빈 미술사 박물관·Google Arts & Culture 자료로 확인): 피터르 브뤼헐(아버지) 「눈 속의 사냥꾼」은 1565년 작으로 빈 미술사 박물관(Kunsthistorisches Museum)에 있다. 안트베르펜의 니클라스 용엘링크가 주문한 한 해의 때를 그린 연작 중 하나로, 연작 가운데 1점은 사라지고 5점이 남았으며 그중 3점이 빈에 있다. 박물관은 지친 개들과 창에 매달린 여우 한 마리를 설명한다. https://www.khm.at/en/objectdb/detail/327/ , https://artsandculture.google.com/asset/hunters-in-the-snow-winter/WgFmzFNNN74nUg
+- H9 창작 부분: "10초 전" 사냥꾼이 걸어오는 움직임, 액자·연작 칸의 색면 그림은 상징 표현이다(원작 이미지를 쓰지 않음, 다른 연작 그림은 색으로만 표시).
+- I9 근거(미국 소방청 USFA 그림 안내, 시 소방서 안내): 옷에 불이 붙으면 뛰지 않는다(바람이 불을 키움). 멈추고, 바닥에 엎드려 손으로 얼굴을 가리고, 불이 꺼질 때까지 구른다. https://www.usfa.fema.gov/gallery/pictographs/stop-drop-roll.html , https://phoenix.gov/fire/safety-information/fire-safety/stopdroproll , https://www.sanjoseca.gov/your-government/departments-offices/fire-department/public-education/fire-prevention/stop-drop-roll , https://www.tn.gov/commerce/news/2016/7/19/state-fire-marshal-children-often-get-confused-about-stop-drop-and-roll.html . 화상은 찬물로 식히고 어른에게 알린다: https://fire.nsw.gov.au/page.php?id=311 . 뛰는 장면은 그리지 않고 X 표시된 선택지로만 보여 줬다.
+- K9 사실 부분: 브라질에서는 아보카도를 우유·설탕과 갈아 단 음료(vitamina de abacate)로 먹는 일이 흔하다. https://www.tudogostoso.com.br/receita/85951-vitamina-de-abacate.html , https://app.ckbk.com/recipe/braz95558c05s001ss001r013/doce-de-abacate . 맛은 평가하지 않았다(시식하지 않음). 우유가 들어간다.
